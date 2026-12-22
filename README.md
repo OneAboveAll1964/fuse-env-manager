@@ -31,6 +31,10 @@
   <a href="#build-from-source">Build</a>
 </p>
 
+<p align="center">
+  <img src="docs/screenshots/vault.png" width="840" alt="Fuse's vault: the tree of projects and environments beside a production .env file with its secrets masked">
+</p>
+
 ## Why Fuse
 
 Every `.env` you have ever written, in one place on your machine, encrypted. Copy one into a new project without hunting through old folders, compare development against production, and put back a value you changed last week.
@@ -79,6 +83,23 @@ fuse diff dev prod         # what is different between two environments
 Install it from the app's **Command line** page, which writes a small launcher into `/usr/local/bin` on macOS or `%LOCALAPPDATA%\Fuse\bin` on Windows. It runs on the copy of Node inside the app, so nothing else has to be installed. On a machine without the app, install [the npm package](https://github.com/OneAboveAll1964/fuse-env-manager-cli) and run `fuse init` to create a vault there.
 
 While the app is open the command talks to it over a loopback socket and uses the session that's already unlocked. With the app closed it opens the encrypted file itself, asks for the master password once and caches it for fifteen minutes. Everything the command can do is listed on that page, each with worked examples.
+
+## Screenshots
+
+<table>
+  <tr>
+    <td><img src="docs/screenshots/projects.png" alt="Projects: the workspace's projects with their folders, files and variables"></td>
+    <td><img src="docs/screenshots/history.png" alt="History: one variable's value before and after a change, with a button to restore it"></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/palette.png" alt="The command palette over the settings page"></td>
+    <td><img src="docs/screenshots/transfer.png" alt="Import and export: choosing what goes into the zip and whether to encrypt it"></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/settings.png" alt="Security settings: master password, this device and automatic locking"></td>
+    <td><img src="docs/screenshots/lock-screen.png" alt="The lock screen asking for the master password"></td>
+  </tr>
+</table>
 
 ## Install
 
