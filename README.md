@@ -6,15 +6,15 @@
 
 <p align="center">
   <b>Every .env file in one encrypted place.</b><br>
-  Copy env files into new projects, compare development with production and bring back values you changed last week.<br>
-  A desktop app for macOS, Windows and Linux plus the <code>fuse</code> command line, with no account, no server and no cloud.
+  Copy env files into new projects, compare development with production, bring back old values.<br>
+  For macOS, Windows and Linux, plus the <code>fuse</code> command line. No account, no cloud.
 </p>
 
 <p align="center">
   <a href="https://github.com/OneAboveAll1964/fuse-env-manager/releases/latest"><img src="https://img.shields.io/github/v/release/OneAboveAll1964/fuse-env-manager?style=flat&color=17b5a8&label=release" alt="Latest release"></a>
   <a href="https://github.com/OneAboveAll1964/fuse-env-manager/releases"><img src="https://img.shields.io/github/downloads/OneAboveAll1964/fuse-env-manager/total?style=flat&color=17b5a8&label=downloads" alt="Downloads"></a>
-  <img src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-01203f?style=flat" alt="macOS, Windows and Linux">
-  <img src="https://img.shields.io/badge/Electron-React%20%2B%20TypeScript-47848f?style=flat&logo=electron&logoColor=white" alt="Electron, React and TypeScript">
+  <img src="https://img.shields.io/badge/macOS%20%7C%20Windows%20%7C%20Linux-01203f?style=flat" alt="macOS, Windows and Linux">
+  <img src="https://img.shields.io/badge/Electron-React-47848f?style=flat&logo=electron&logoColor=white" alt="Electron and React">
   <img src="https://img.shields.io/badge/vault-AES--256--GCM-2ea44f?style=flat" alt="Vault encrypted with AES-256-GCM">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT%20%2B%20attribution-blue?style=flat" alt="MIT License with attribution"></a>
 </p>
