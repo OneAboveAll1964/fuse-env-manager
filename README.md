@@ -4,6 +4,10 @@
 
 # Fuse - Keep your Environment Variables in One Encrypted Place
 
+<p align="center">
+  <a href="https://github.com/OneAboveAll1964/fuse-env-manager/releases"><img src="https://img.shields.io/github/downloads/OneAboveAll1964/fuse-env-manager/total?label=downloads&color=2ea44f" alt="Total downloads"></a>
+</p>
+
 Every `.env` you have ever written, in one place on your machine, encrypted. Copy
 one into a new project without hunting through old folders, compare development
 against production, and put back a value you changed last week.
