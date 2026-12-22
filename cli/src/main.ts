@@ -11,7 +11,7 @@ import * as tree from './commands/tree';
 import * as vars from './commands/vars';
 import * as vault from './commands/vault';
 
-const VERSION = '1.0.0';
+const VERSION = '1.1.0';
 
 const ALIASES: Record<string, string> = {
   ls: 'ls',

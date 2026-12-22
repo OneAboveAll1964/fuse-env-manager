@@ -86,7 +86,7 @@ export function AboutPage(): JSX.Element {
               Fuse
             </h2>
             <div className="mt-1.5 flex items-center gap-2">
-              <Badge variant="brand">{status.appVersion || '1.0.0'}</Badge>
+              <Badge variant="brand">{status.appVersion || '1.1.0'}</Badge>
               <Badge variant="neutral">{status.platform}</Badge>
             </div>
             <p className="mt-4 text-[13px] leading-relaxed text-slate-500 dark:text-slate-400">
